@@ -1,0 +1,21 @@
+.footer {
+  background: var(--color-dark);
+  padding: 2.5rem 0;
+  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-sub {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.45);
+}
